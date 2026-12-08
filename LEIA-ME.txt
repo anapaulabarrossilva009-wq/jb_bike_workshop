@@ -1,0 +1,24 @@
+JG BIKE WORKSHOP — PACOTE CORRIGIDO
+
+Envie estes arquivos para a RAIZ do repositório GitHub (todos no mesmo nível):
+index.html
+admin.html
+config.js
+supabase.sql
+logo.jpeg (logo original)
+oficina.mp4 (vídeo original)
+
+Passos:
+1. Extraia este ZIP.
+2. No repositório GitHub, use Add file > Upload files.
+3. Selecione os seis arquivos acima juntos e faça Commit changes.
+4. Não coloque logo.jpeg ou oficina.mp4 dentro de outra pasta. Eles devem ficar ao lado de index.html.
+5. Aguarde o GitHub Pages atualizar e recarregue a página (Ctrl+F5 no computador).
+
+A pasta assets também contém cópias dos arquivos, mas esta versão usa os arquivos da raiz para evitar erro de caminho.
+
+O painel /admin.html depende de configurar Supabase em config.js e executar supabase.sql. Use apenas a chave anon/public; nunca exponha a service_role ou senha no site.
+
+JG Bike Workshop — José Guilherme
+WhatsApp: (81) 99605-9169
+Instagram: @jb_bikes__
